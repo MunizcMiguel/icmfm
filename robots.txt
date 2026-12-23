@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://diegodiazsalamanca.github.io/icmfm/sitemap.xml

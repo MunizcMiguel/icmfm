@@ -8,8 +8,9 @@ DTSTAMP:20261029T120000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:ICMFM XXII - International Colloquium on Mechanical Fatigue of Metals
-LOCATION:Universidad Laboral de Gijon\, Gijon\, Spain
-DESCRIPTION:XXII International Colloquium on Mechanical Fatigue of Metals. https://munizcmiguel.github.io/icmfm/
-URL:https://munizcmiguel.github.io/icmfm/
+LOCATION:Hotel Abba Playa Gijon\, Paseo del Doctor Fleming 37\, 33203 Gijon\, Spain
+DESCRIPTION:XXII International Colloquium on Mechanical Fatigue of Metals. 
+ https://diegodiazsalamanca.github.io/icmfm/
+URL:https://diegodiazsalamanca.github.io/icmfm/
 END:VEVENT
 END:VCALENDAR
